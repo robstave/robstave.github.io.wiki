@@ -7,3 +7,7 @@
 # Battery
 
 4 CR2032 clip
+
+# Jacks
+
+20 - 1/4 phono jack connections
