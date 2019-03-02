@@ -1,7 +1,7 @@
 # Sensors
 
-3 - Capacitive
-1 - Motion
+ 3 - Capacitive
+ 1 - Motion
 2 - Distance
 5 - Light (Trigger adj)
 
