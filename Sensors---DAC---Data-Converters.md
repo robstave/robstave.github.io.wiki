@@ -15,6 +15,8 @@
 
 1 - hih-6138  (working?)
 
+2 - MCP9808  IC2
+
 ? - Lm35
 
 2 - CJMCU-75  ( 75a based I2C)
