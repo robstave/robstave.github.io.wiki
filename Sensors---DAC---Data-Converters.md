@@ -4,6 +4,11 @@
 2 - Distance
 5 - Light (Trigger adj)
 
+thisi s a 
+sdf
+
+sss
+
 ## Temp
 4  - ky-013
 1 - hih-6138  (working?)
