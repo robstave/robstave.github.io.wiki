@@ -12,6 +12,10 @@
 
 1 lm368 board...does not look as workable...
 
+# Servos
+
+Adafruit 16-Channel 12-bit PWM/Servo Shield - I2C interface ( 17 bucks....should use this!!!)
+
 # Other
 
 2 - Pt2399 Reberv board (Assembled!!!)
