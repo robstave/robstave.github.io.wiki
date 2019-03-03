@@ -37,6 +37,7 @@
 
 1 Itsy Bitsy m4
 
+1 Isty Bitsy M0 Express
 
 # SM32
 
